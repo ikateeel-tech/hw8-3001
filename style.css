@@ -1,0 +1,9 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-image: url(bg-1350.jpg);
+    //background-repeat: no-repeat;
+}
+canvas {
+  display: block;
+}
